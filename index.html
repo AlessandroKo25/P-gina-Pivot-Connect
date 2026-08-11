@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pivot Connect</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+
+  <link rel="icon" href="Imagenes/logazos.png">
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <section class="section-hero">
+    <div class="bg-pattern"></div>
+    <div class="container hero-grid">
+      <div class="hero-text-side">
+        <span class="badge-tag">Por qué Pivot Connect</span>
+        <h1 class="hero-title">Simple, escalable y sin costos ocultos</h1>
+        <p class="hero-subtitle">Un solo precio que crece contigo. Sin amarres, sin comisiones por venta y sin sorpresas en la factura.</p>
+        
+        <div class="promo-pill">
+          <span class="pill-icon">🎁</span>
+          <span><strong>15 días gratis</strong> + 50% OFF por los primeros 60 días</span>
+        </div>
+      </div>
+
+      <div class="hero-card-side">
+        <div class="price-card">
+          <div class="price-header">
+            <div class="price-value">
+              <span class="price-label">DESDE</span>
+              <div class="amount">1 UF <span class="tax">/mes + IVA</span></div>
+            </div>
+            <span class="price-badge">Precio Fijo</span>
+          </div>
+
+          <hr class="card-divider">
+
+          <h3 class="features-title">Independientemente de tus ventas:</h3>
+          <ul class="features-list">
+            <li><i data-lucide="check-circle-2"></i> Sincronización de stock y precios</li>
+            <li><i data-lucide="check-circle-2"></i> Boleta y factura automática</li>
+            <li><i data-lucide="check-circle-2"></i> Sin límite de productos</li>
+            <li><i data-lucide="check-circle-2"></i> Sin comisiones por venta</li>
+            <li><i data-lucide="check-circle-2"></i> Sin costos de instalación (setup)</li>
+            <li><i data-lucide="check-circle-2"></i> Activación express en &lt; 24h</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="section-calculator" id="cotizador">
+    <div class="container">
+      <div class="calc-header">
+        <span class="badge-tag-dark">Cotizador Interactivo</span>
+        <h2>Arma tu integración a la medida</h2>
+        <p>Selecciona tus canales de venta y servicios para calcular tu tarifa mensual estimada.</p>
+      </div>
+
+      <div class="calculator-card">
+        <div class="step-block">
+          <div class="step-header">
+            <span class="step-number">1</span>
+            <div>
+              <h3>Selecciona tus Canales de Venta</h3>
+              <p>Cada canal tiene un valor base de 1 UF / mes.</p>
+            </div>
+          </div>
+
+          <div class="channels-picker">
+            <label class="channel-card">
+              <input type="checkbox" class="channel-check" value="1">
+              <div class="card-content">
+                <img src="Imagenes/mercadolibre.png" alt="Mercado Libre" class="channel-logo">
+                <span>Mercado Libre</span>
+              </div>
+            </label>
+
+            <label class="channel-card">
+              <input type="checkbox" class="channel-check" value="1">
+              <div class="card-content">
+                <img src="Imagenes/falabellal.png" alt="Falabella" class="channel-logo">
+                <span>Falabella</span>
+              </div>
+            </label>
+
+            <label class="channel-card">
+              <input type="checkbox" class="channel-check" value="1">
+              <div class="card-content">
+                <img src="Imagenes/ripley.png" alt="Ripley" class="channel-logo">
+                <span>Ripley</span>
+              </div>
+            </label>
+
+            <label class="channel-card">
+              <input type="checkbox" class="channel-check" value="1">
+              <div class="card-content">
+                <img src="Imagenes/walmart.png" alt="Walmart" class="channel-logo">
+                <span>Walmart</span>
+              </div>
+            </label>
+
+            <label class="channel-card">
+              <input type="checkbox" class="channel-check" value="1">
+              <div class="card-content">
+                <img src="Imagenes/paris.png" alt="Paris" class="channel-logo">
+                <span>Paris</span>
+              </div>
+            </label>
+
+            <label class="channel-card" id="shopify-card">
+              <input type="checkbox" class="channel-check" id="shopify-check" value="1">
+              <div class="card-content">
+                <img src="Imagenes/shopify.png" alt="Shopify" class="channel-logo">
+                <span>Shopify</span>
+              </div>
+            </label>
+
+            <label class="channel-card">
+              <input type="checkbox" class="channel-check" value="1">
+              <div class="card-content">
+                <img src="Imagenes/wooCommerce.png" alt="WooCommerce" class="channel-logo">
+                <span>WooCommerce</span>
+              </div>
+            </label>
+
+            <label class="channel-card">
+              <input type="checkbox" class="channel-check" value="1">
+              <div class="card-content">
+                <img src="Imagenes/jumpseller.png" alt="Jumpseller" class="channel-logo">
+                <span>Jumpseller</span>
+              </div>
+            </label>
+
+            <label class="channel-card">
+              <input type="checkbox" class="channel-check" value="1">
+              <div class="card-content">
+                <img src="Imagenes/tiendanube.png" alt="Tiendanube" class="channel-logo">
+                <span>Tiendanube</span>
+              </div>
+            </label>
+
+            <label class="channel-card">
+              <input type="checkbox" class="channel-check" value="1">
+              <div class="card-content">
+                <img src="Imagenes/rappi.png" alt="Rappi" class="channel-logo">
+                <span>Rappi</span>
+              </div>
+            </label>
+
+            <label class="channel-card">
+              <input type="checkbox" class="channel-check" value="1">
+              <div class="card-content">
+                <img src="Imagenes/pedidosya.png" alt="PedidosYa" class="channel-logo">
+                <span>PedidosYa</span>
+              </div>
+            </label>
+          </div>
+        </div>
+
+        <div class="shopify-options" id="shopify-options">
+          <div class="option-box">
+            <i data-lucide="git-branch" class="box-icon"></i>
+            <div class="box-text">
+              <h4>Sucursales adicionales de Shopify</h4>
+              <p>Agrega bodegas o tiendas físicas adicionales (+0.5 UF c/u).</p>
+            </div>
+            <div class="quantity-counter">
+              <button type="button" class="btn-qty" id="btn-minus-branch" aria-label="Disminuir sucursales">−</button>
+              <span id="branch-count-display">0</span>
+              <button type="button" class="btn-qty" id="btn-plus-branch" aria-label="Aumentar sucursales">+</button>
+              <span class="qty-label">sucursales adicionales</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="step-block">
+          <div class="step-header">
+            <span class="step-number">2</span>
+            <div>
+              <h3>Módulos Adicionales (Add-ons)</h3>
+              <p>Potencia la gestión de tu bodega y operaciones.</p>
+            </div>
+          </div>
+
+          <div class="addons-grid">
+            <label class="addon-card">
+              <input type="checkbox" id="pickpack-check">
+              <div class="addon-info">
+                <div class="addon-title">
+                  <i data-lucide="boxes"></i>
+                  <strong>Pick & Pack</strong>
+                </div>
+                <p>Validación de despacho en bodega con pistoleo de lectura.</p>
+                <span class="addon-price-tag">+1 UF base + 0.5 UF por canal</span>
+              </div>
+            </label>
+
+            <label class="addon-card">
+              <input type="checkbox" id="cancelaciones-check">
+              <div class="addon-info">
+                <div class="addon-title">
+                  <i data-lucide="rotate-ccw"></i>
+                  <strong>Gestión de Cancelaciones</strong>
+                </div>
+                <p>Automatización de notas de crédito y devoluciones de stock.</p>
+                <span class="addon-price-tag">+1 UF base + 2 UF por canal</span>
+              </div>
+            </label>
+          </div>
+        </div>
+
+        <div class="summary-footer">
+          <div class="summary-details">
+            <span class="summary-title">ESTIMACIÓN MENSUAL</span>
+            <div class="total-price" id="total-display">0 UF <span class="tax">+ IVA / mes</span></div>
+            <span class="channels-summary-text" id="channels-count-text">0 canales seleccionados</span>
+          </div>
+
+          <button type="button" class="btn-submit" id="submit-btn">
+            Solicitar esta configuración
+            <i data-lucide="arrow-right"></i>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>
